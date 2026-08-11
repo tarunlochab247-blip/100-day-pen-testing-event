@@ -4,7 +4,7 @@
 
 # 📅 Day 2: File System & Permissions
 
-> **Goal:** Understand how Linux organizes files and controls access.
+> **Goal:** Understand how Linux   files and controls access.
 > Privilege escalation and CTF flags are all about exploiting weak permissions.
 
 ---
